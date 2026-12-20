@@ -1893,14 +1893,6 @@ W.__miami = {
       navigator.serviceWorker.register('sw.js').then(function () { window.__pwa.sw = true; }).catch(function () {});
     });
   }
-  // fullscreen on start so there is no browser chrome
-  var sb = document.getElementById('btnStart');
-  if (sb) sb.addEventListener('click', function () {
-    try {
-      var el = document.documentElement;
-      if (el.requestFullscreen) { var p = el.requestFullscreen({ navigationUI: 'hide' }); if (p && p.catch) p.catch(function () {}); }
-    } catch (e) {}
-  });
 })();
 </script>
 </body>
