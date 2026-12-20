@@ -1,5 +1,5 @@
 /* ميامي نايتس 3D — offline cache */
-var CACHE = 'miami-nights-v1';
+var CACHE = 'miami-nights-v2';
 var ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', function (e) {
