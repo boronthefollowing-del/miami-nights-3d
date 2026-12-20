@@ -1146,7 +1146,7 @@ function enterCar(c) {
   player.pos.set(c.obj.position.x, 0, c.obj.position.z);
   c.obj.add(beamMesh);
   beamMesh.visible = true;
-  toast('ركبت العربية 🚗');
+  toast('ركبت العربية ');
   setActButton(null);
 }
 function exitCar() {
@@ -1390,7 +1390,7 @@ function updateBags(dt) {
       b.obj.visible = false;
       state.bags++;
       state.money += 50;
-      toast('+$50 💵');
+      toast('+$50 ');
       checkMissionBags();
       saveGame();
     }
@@ -1592,7 +1592,7 @@ function updateHUD(force) {
     elHint.textContent = 'لمّ الفلوس واتفسح براحتك';
   }
   var stars = '';
-  for (var i = 0; i < 3; i++) stars += i < Math.round(state.heat) ? '★' : '☆';
+  for (var i = 0; i < 3; i++) stars += i < Math.round(state.heat) ? ' ' : ' ';
   elWanted.textContent = stars;
   elWanted.className = state.heat > 0 ? 'on' : '';
 
@@ -1734,7 +1734,7 @@ document.getElementById('btnStart').addEventListener('click', function () {
   toast('يلا بينا!');
 });
 document.getElementById('btnHow').addEventListener('click', function () {
-  toast('اسحب بالشمال تلف الكاميرا · يمين تمشي · ✋ تركب');
+  toast('اسحب بالشمال تلف الكاميرا · يمين تمشي · تركب');
 });
 document.getElementById('btnMenu').addEventListener('click', toggleMenu);
 document.getElementById('menuResume').addEventListener('click', toggleMenu);
